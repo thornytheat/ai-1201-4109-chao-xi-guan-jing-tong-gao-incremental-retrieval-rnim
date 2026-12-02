@@ -15,6 +15,16 @@ PYTHONPATH=src python3 -m tide_visits request sample_data/request.json
 PYTHONPATH=src python3 -m unittest
 ```
 
+更名批次演练（裁定发布范围 → 同版发布 → 发布后用新称实查 → 重试幂等）：
+
+```sh
+PYTHONPATH=src python3 -m tide_visits rename-demo
+PYTHONPATH=src python3 -m tide_visits --db var/catalog.sqlite seed
+PYTHONPATH=src python3 -m tide_visits --db var/catalog.sqlite rename-batch sample_data/rename_batch.json
+```
+
+`rename-batch` 逐条做“新称在指定海湾试查”，挂起查不到栈道的更名，并把两湾争用俗称的稿作为原子簇裁定；放行的新称与配套通告合并为一个发布修订，同批次重试返回原回执。详见 [更名批次裁定](docs/RENAME-BATCH.md)。
+
 `demo` 单次输出正常请求、增量变更、异常结果和回滚结果，使用临时目录。演示查询为 `tide path`。观景通告撤下或有效期异常时，目录等待发布。
 
 容器启动后可查看服务状态及当前发布版。
@@ -27,7 +37,7 @@ curl -sf http://127.0.0.1:18208/api/bays/notices \
   -H 'Content-Type: application/json' --data-binary @sample_data/request.json
 ```
 
-`seed`、`request`、`publish`、`rollback`、`health`、`routes`、`serve` 可通过 `python3 -m tide_visits --help` 查看。`--db` 指定持久化位置，默认 `var/catalog.sqlite`。Compose 数据存放在命名卷中，重建服务容器后仍有效。支持具备 pytest 的环境直接执行 `pytest -q`。
+`seed`、`request`、`publish`、`rollback`、`rename-batch`、`rename-adjudicate`、`rename-demo`、`health`、`routes`、`serve` 可通过 `python3 -m tide_visits --help` 查看。`--db` 指定持久化位置，默认 `var/catalog.sqlite`，全局参数须置于子命令之前。Compose 数据存放在命名卷中，重建服务容器后仍有效。支持具备 pytest 的环境直接执行 `pytest -q`。
 
 ## 使用说明
 
@@ -35,3 +45,4 @@ curl -sf http://127.0.0.1:18208/api/bays/notices \
 - [业务模块与边界操作](docs/DEPTH.md)
 - [实际演练步骤](docs/OPERATIONS.md)
 - [维护时的隐私与权限约定](docs/ACCESS.md)
+- [栈道更名批次裁定与同版发布](docs/RENAME-BATCH.md)

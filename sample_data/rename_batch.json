@@ -1,0 +1,250 @@
+{
+  "batch_id": "rename-gate-20261202-am",
+  "base": 1,
+  "at": 1796100000,
+  "drafts": [
+    {
+      "rename_id": "rn-dongdi-01",
+      "target": "pier-notice-a",
+      "bay": "north",
+      "old_name": "海堤东口",
+      "new_name": "东汀云栈",
+      "notice": {
+        "area": "north",
+        "bay_sector": "tide_visits-office",
+        "boardwalk_bulletin_facets": [
+          "tidal boardwalk",
+          "accessible",
+          "walk-up"
+        ],
+        "boardwalk_bulletin_group": "central-series",
+        "boardwalk_bulletin_live_from": 1796013600,
+        "boardwalk_bulletin_live_until": 1796121600,
+        "boardwalk_bulletin_publisher": "operations",
+        "boardwalk_bulletin_terms": [
+          "tidal boardwalk",
+          "tide path",
+          "东汀云栈"
+        ],
+        "boardwalk_clear_cm": 220.0,
+        "booking_gate_minutes": 20.0,
+        "bulletin_heading": "Tidal Boardwalk · 东汀云栈开放单",
+        "bulletin_sequence": 7,
+        "bulletin_series": "field-log",
+        "certificate_until": 1796107200,
+        "checkpoints": [
+          {
+            "at": 1796099820,
+            "authority": "field-office",
+            "reference": "pier-notice-a-pass",
+            "signature": "verified"
+          }
+        ],
+        "default_walk_m": 145,
+        "districts": [
+          "harbor-walk",
+          "station-east"
+        ],
+        "group_entry_slots": 35.0,
+        "id": "pier-notice-a",
+        "inspected_at": 1796099400,
+        "issuing_pier": "CIV-PIER-NOTICE-A",
+        "location": [
+          125,
+          35
+        ],
+        "notice_state": "open",
+        "plan_observation_batch": "readings-1",
+        "plan_observation_updated_at": 1796099930,
+        "recorded_at": 1796099700,
+        "source_assurance": 0.95,
+        "step_free": true,
+        "tidal_headroom_cm": 90.0
+      }
+    },
+    {
+      "rename_id": "rn-wuwan-02",
+      "target": "pier-notice-b",
+      "bay": "north",
+      "old_name": "第二展台",
+      "new_name": "雾湾寻踪栈",
+      "notice": {
+        "area": "north",
+        "bay_sector": "tide_visits-satellite",
+        "boardwalk_bulletin_facets": [
+          "tidal boardwalk",
+          "accessible",
+          "walk-up"
+        ],
+        "boardwalk_bulletin_group": "central-series",
+        "boardwalk_bulletin_live_from": 1796013600,
+        "boardwalk_bulletin_live_until": 1796121600,
+        "boardwalk_bulletin_publisher": "operations",
+        "boardwalk_bulletin_terms": [
+          "tidal boardwalk",
+          "tide path"
+        ],
+        "boardwalk_clear_cm": 229.0,
+        "booking_gate_minutes": 25.0,
+        "bulletin_heading": "Tidal Boardwalk · 第二展台开放单",
+        "bulletin_sequence": 3,
+        "bulletin_series": "publisher-register",
+        "certificate_until": 1796107200,
+        "checkpoints": [
+          {
+            "at": 1796099820,
+            "authority": "field-office",
+            "reference": "pier-notice-b-pass",
+            "signature": "verified"
+          }
+        ],
+        "default_walk_m": 255,
+        "districts": [
+          "harbor-walk",
+          "station-east"
+        ],
+        "group_entry_slots": 45.75,
+        "id": "pier-notice-b",
+        "inspected_at": 1796099310,
+        "issuing_pier": "CIV-PIER-NOTICE-B",
+        "location": [
+          195,
+          65
+        ],
+        "notice_state": "open",
+        "plan_observation_batch": "readings-1",
+        "plan_observation_updated_at": 1796099890,
+        "recorded_at": 1796099700,
+        "source_assurance": 0.85,
+        "step_free": true,
+        "tidal_headroom_cm": 105.5
+      }
+    },
+    {
+      "rename_id": "rn-yueya-n-03",
+      "target": "pier-notice-c",
+      "bay": "north",
+      "old_name": "北观景台",
+      "new_name": "北屿观潮栈",
+      "colloquial_names": [
+        "月牙湾栈道"
+      ],
+      "notice": {
+        "area": "north",
+        "bay_sector": "tide_visits-office",
+        "boardwalk_bulletin_facets": [
+          "tidal boardwalk",
+          "accessible",
+          "walk-up"
+        ],
+        "boardwalk_bulletin_group": "pier-notice-c",
+        "boardwalk_bulletin_live_from": 1796013600,
+        "boardwalk_bulletin_live_until": 1796121600,
+        "boardwalk_bulletin_publisher": "operations",
+        "boardwalk_bulletin_terms": [
+          "tidal boardwalk",
+          "tide path",
+          "北屿观潮栈",
+          "月牙湾栈道"
+        ],
+        "boardwalk_clear_cm": 238.0,
+        "booking_gate_minutes": 30.0,
+        "bulletin_heading": "Tidal Boardwalk · 北屿观潮栈场次单（俗称月牙湾栈道）",
+        "bulletin_sequence": 8,
+        "bulletin_series": "field-log",
+        "certificate_until": 1796107200,
+        "checkpoints": [
+          {
+            "at": 1796099820,
+            "authority": "field-office",
+            "reference": "pier-notice-c-pass",
+            "signature": "verified"
+          }
+        ],
+        "default_walk_m": 365,
+        "districts": [
+          "harbor-walk",
+          "station-east"
+        ],
+        "group_entry_slots": 56.5,
+        "id": "pier-notice-c",
+        "inspected_at": 1796099220,
+        "issuing_pier": "CIV-PIER-NOTICE-C",
+        "location": [
+          265,
+          95
+        ],
+        "notice_state": "open",
+        "plan_observation_batch": "readings-2",
+        "plan_observation_updated_at": 1796099850,
+        "recorded_at": 1796099700,
+        "source_assurance": 0.75,
+        "step_free": false,
+        "tidal_headroom_cm": 121.0
+      }
+    },
+    {
+      "rename_id": "rn-yueya-s-04",
+      "target": "southern-boardwalk",
+      "bay": "south",
+      "old_name": "南湾步道",
+      "new_name": "南湾听潮栈",
+      "colloquial_names": [
+        "月牙湾栈道"
+      ],
+      "notice": {
+        "area": "south",
+        "bay_sector": "tide_visits-satellite",
+        "boardwalk_bulletin_facets": [
+          "tidal boardwalk",
+          "accessible",
+          "walk-up"
+        ],
+        "boardwalk_bulletin_group": "southern-boardwalk",
+        "boardwalk_bulletin_live_from": 1796013600,
+        "boardwalk_bulletin_live_until": 1796121600,
+        "boardwalk_bulletin_publisher": "operations",
+        "boardwalk_bulletin_terms": [
+          "tidal boardwalk",
+          "tide path",
+          "南湾听潮栈",
+          "月牙湾栈道"
+        ],
+        "boardwalk_clear_cm": 247.0,
+        "booking_gate_minutes": 35.0,
+        "bulletin_heading": "Tidal Boardwalk · 南湾听潮栈步道单（俗称月牙湾栈道）",
+        "bulletin_sequence": 9,
+        "bulletin_series": "publisher-register",
+        "certificate_until": 1796107200,
+        "checkpoints": [
+          {
+            "at": 1796099820,
+            "authority": "field-office",
+            "reference": "southern-boardwalk-pass",
+            "signature": "verified"
+          }
+        ],
+        "default_walk_m": 475,
+        "districts": [
+          "harbor-walk",
+          "station-east"
+        ],
+        "group_entry_slots": 67.25,
+        "id": "southern-boardwalk",
+        "inspected_at": 1796099130,
+        "issuing_pier": "CIV-SOUTHERN-BOARDWALK",
+        "location": [
+          335,
+          125
+        ],
+        "notice_state": "open",
+        "plan_observation_batch": "readings-2",
+        "plan_observation_updated_at": 1796099810,
+        "recorded_at": 1796099700,
+        "source_assurance": 0.6499999999999999,
+        "step_free": true,
+        "tidal_headroom_cm": 136.5
+      }
+    }
+  ]
+}

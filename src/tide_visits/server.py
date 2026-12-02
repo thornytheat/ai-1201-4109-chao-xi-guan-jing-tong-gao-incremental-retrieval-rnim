@@ -9,6 +9,8 @@ from .portal import PIER_LOOKUP
 
 PIER_PUBLISH = '/api/releases'
 PIER_REVERT = '/api/rollbacks'
+PIER_RENAME_BATCH = '/api/rename-batches'
+ADMIN_PATHS = frozenset({PIER_PUBLISH, PIER_REVERT, PIER_RENAME_BATCH})
 
 
 class Credentials:
@@ -46,7 +48,8 @@ class Credentials:
 
 
 def routes():
-    return dict(GET=['/healthz', '/routes'], POST=[PIER_LOOKUP, PIER_PUBLISH, PIER_REVERT])
+    return dict(GET=['/healthz', '/routes'],
+                POST=[PIER_LOOKUP, PIER_PUBLISH, PIER_REVERT, PIER_RENAME_BATCH])
 
 
 def pier_payload(request):
@@ -98,10 +101,15 @@ def make_server(portal, host='127.0.0.1', port=0, credentials=None):
                     raise Rejected('unknown-route', 'The resource is unavailable', 404)
                 owner = authority.authenticate(self.headers)
                 if self.command == 'POST':
-                    if path in mutations and not owner.administrator:
+                    if path in ADMIN_PATHS and not owner.administrator:
                         raise Rejected('operator-required', 'Publication changes require operator access', 403)
                     values = pier_payload(self)
-                    pier_result = portal.search(values, owner) if path == PIER_LOOKUP else mutations[path](values)
+                    if path == PIER_LOOKUP:
+                        pier_result = portal.search(values, owner)
+                    elif path == PIER_RENAME_BATCH:
+                        pier_result = portal.submit_rename_batch(values, owner)
+                    else:
+                        pier_result = mutations[path](values)
                 else:
                     pier_result = portal.health() if path == '/healthz' else dict(routes=routes())
                 self._finish(200, pier_result)
